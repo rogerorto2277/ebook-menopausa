@@ -1,0 +1,422 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta name="robots" content="noindex" />
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Clínica de Olhos Santa Lúcia, oftalmologia em Salvador</title>
+  <meta name="description" content="Clínica de Olhos Santa Lúcia, em Salvador, Bahia. Consultas, exames, cirurgias, pequenas cirurgias, lentes de contato." />
+  <meta name="theme-color" content="#1c0710" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Fraunces:opsz,wght@9..144,400;9..144,600&family=Barlow+Condensed:wght@700&family=Nunito:wght@700&display=swap" rel="stylesheet" />
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/img/favicon-32.png" />
+  <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Clínica de Olhos Santa Lúcia, oftalmologia em Salvador" />
+  <meta property="og:description" content="Consultas, exames, cirurgias e lentes de contato, em Salvador, Bahia." />
+  <meta property="og:image" content="assets/img/og-image.png" />  <link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+<body>
+  <canvas id="scene3d" aria-hidden="true"></canvas>
+
+  <!-- ===== HEADER ===== -->
+  <header class="site-header" id="siteHeader">
+    <div class="header-inner">
+      <a class="brand" href="#inicio" aria-label="Clínica de Olhos Santa Lúcia, início">
+        <svg class="brand-logo" viewBox="22 34 476 220" role="img" aria-label="Logomarca Santa Lúcia" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <radialGradient id="hsf" cx=".36" cy=".3" r=".82"><stop offset="0" stop-color="#FFE3E8"/><stop offset=".5" stop-color="#F0B5C0"/><stop offset="1" stop-color="#D6455D"/></radialGradient>
+    <linearGradient id="hbw" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#F7C7D0"/><stop offset="1" stop-color="#F0B5C0"/></linearGradient>
+  </defs>
+  <path d="M30 150 L196 150 C206 190 236 212 272 214 C334 214 424 190 490 142 C440 216 350 252 265 248 C150 248 60 216 30 150 Z" fill="url(#hbw)"/>
+  <circle cx="262" cy="108" r="68" fill="url(#hsf)"/>
+  <ellipse cx="238" cy="78" rx="19" ry="11" fill="#fff" opacity=".6" transform="rotate(-32 238 78)"/>
+  <ellipse cx="236" cy="77" rx="8" ry="4.5" fill="#fff" opacity=".95" transform="rotate(-32 236 77)"/>
+</svg>
+        <span class="brand-text">
+          <span class="bt-1">clínica de olhos</span>
+          <span class="bt-2">SANTA LÚCIA</span>
+        </span>
+      </a>
+
+      <nav class="main-nav" aria-label="Navegação principal">
+        <a href="#sobre">A Clínica</a>
+        <a href="#especialidades">Especialidades</a>
+        <a href="#depoimentos">Depoimentos</a>
+        <a href="#contato">Contato</a>
+      </nav>
+
+      <a class="btn btn-primary btn-sm header-cta" href="#contato">
+        <span>Agendar consulta</span>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </a>
+
+      <button class="nav-toggle" id="navToggle" aria-label="Abrir menu" aria-expanded="false" aria-controls="mobileMenu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+
+    <div class="mobile-menu" id="mobileMenu">
+      <a href="#sobre">A Clínica</a>
+      <a href="#especialidades">Especialidades</a>
+      <a href="#depoimentos">Depoimentos</a>
+      <a href="#contato">Contato</a>
+      <a class="btn btn-primary" href="#contato">Agendar consulta</a>
+    </div>
+  </header>
+
+  <main>
+    <!-- ===== HERO ===== -->
+    <section class="hero" id="inicio">
+      <div class="hero-glow" aria-hidden="true"></div>
+      <div class="container hero-grid">
+        <div class="hero-copy reveal">
+          <span class="pill">
+            <span class="dot"></span>
+            Oftalmologia em Salvador, Bahia
+          </span>
+
+          <h1>
+            Consultas, exames e cirurgias dos olhos
+            <span class="grad-text">em Salvador.</span>
+          </h1>
+
+          <p class="hero-sub">
+            Na <strong>Clínica de Olhos Santa Lúcia</strong> você faz consulta, exames e cirurgia
+            e é acompanhado do primeiro atendimento até o pós-operatório.
+          </p>
+
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#contato">
+              Agendar avaliação
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </a>
+            <a class="btn btn-ghost" href="#especialidades">Ver especialidades</a>
+          </div>
+
+
+        </div>
+
+        <div class="hero-visual reveal" aria-hidden="true">
+          <div class="orbit-card card-a">
+            <span class="card-icon">◎</span>
+            <div><strong>Catarata</strong><small>Cirurgia com lente intraocular</small></div>
+          </div>
+          <div class="orbit-card card-b">
+            <span class="card-icon">✧</span>
+            <div><strong>Cirurgia refrativa</strong><small>Correção de grau a laser</small></div>
+          </div>
+          <div class="orbit-card card-c">
+            <span class="card-icon">♥</span>
+            <div><strong>Consultas e exames</strong><small>Agende pelo site</small></div>
+          </div>
+          <div class="hero-ring ring-1"></div>
+          <div class="hero-ring ring-2"></div>
+          <div class="hero-ring ring-3"></div>
+        </div>
+      </div>
+
+      <div class="marquee" aria-hidden="true">
+        <div class="marquee-track">
+          <span>Exames de refração</span><span>·</span>
+          <span>Catarata</span><span>·</span>
+          <span>Glaucoma</span><span>·</span>
+          <span>Lentes de contato</span><span>·</span>
+          <span>Cirurgia refrativa</span><span>·</span>
+          <span>Pequenas cirurgias</span><span>·</span>
+
+          <span>Exames de refração</span><span>·</span>
+          <span>Catarata</span><span>·</span>
+          <span>Glaucoma</span><span>·</span>
+          <span>Lentes de contato</span><span>·</span>
+          <span>Cirurgia refrativa</span><span>·</span>
+          <span>Pequenas cirurgias</span><span>·</span>
+
+        </div>      </div>
+    </section>
+
+    <!-- ===== SOBRE ===== -->
+    <section class="section" id="sobre">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">Quem somos</span>
+          <h2>Uma clínica de olhos<br />em Salvador.</h2>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-visual reveal" aria-hidden="true">
+            <div class="glass-panel panel-main">
+              <div class="panel-eye-3d">
+                <div class="eye-sphere">
+                  <div class="eye-iris"><span class="eye-pupil"></span></div>
+                </div>
+                <div class="eye-scan"></div>
+              </div>
+              <p class="panel-caption">Cuidado com o seu olhar</p>
+            </div>
+
+
+          </div>
+
+          <div class="about-copy reveal">
+            <p class="lead">
+              A Santa Lúcia é uma clínica de olhos em Salvador. Atendemos consultas, exames,
+              cirurgias, pequenas cirurgias, lentes de contato.
+            </p>
+            <p>
+              Em cada consulta, o médico explica o que encontrou e o que precisa ser feito,
+              e você tira as dúvidas antes de decidir o tratamento.
+            </p>
+            <ul class="feature-list">
+              <li>
+                <span class="fi">1</span>
+                <div><strong>Consulta e exames</strong><p>Avaliação dos olhos e explicação do resultado na própria consulta.</p></div>
+              </li>
+              <li>
+                <span class="fi">2</span>
+                <div><strong>Equipe</strong><p>Oftalmologistas e equipe de enfermagem.</p></div>
+              </li>
+              <li>
+                <span class="fi">3</span>
+                <div><strong>Agendamento</strong><p>Marque pelo formulário do site ou por telefone.</p></div>
+              </li>
+            </ul>
+
+            <a class="btn btn-ghost" href="#especialidades">Conhecer as especialidades</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== ESPECIALIDADES ===== -->
+    <section class="section section-alt" id="especialidades">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">Especialidades</span>
+          <h2>O que a clínica<br />atende.</h2>
+          <p class="section-sub">
+            Consultas, exames, cirurgias e lentes de contato.
+          </p>
+        </div>
+
+        <div class="services-grid">
+          <article class="service-card reveal" style="--d:0s">
+            <div class="service-icon">◉</div>
+            <h3>Consultas &amp; Refração</h3>
+            <p>Exame de vista, medida do grau e receita de óculos.</p>
+            <ul><li>Exame de vista</li><li>Medida do grau</li><li>Receita de óculos</li></ul>
+          </article>
+
+          <article class="service-card reveal" style="--d:.06s">
+            <div class="service-icon">◎</div>
+            <h3>Catarata</h3>
+            <p>Cirurgia de catarata por facoemulsificação, com escolha da lente intraocular.</p>
+            <ul><li>Facoemulsificação</li><li>Lentes intraoculares</li><li>Acompanhamento</li></ul>
+          </article>
+
+          <article class="service-card reveal" style="--d:.12s">
+            <div class="service-icon">◐</div>
+            <h3>Glaucoma</h3>
+            <p>Controle da pressão dos olhos e acompanhamento da doença.</p>
+            <ul><li>Medida da pressão</li><li>Campo visual</li><li>Tratamento clínico ou cirúrgico</li></ul>
+          </article>
+
+          <article class="service-card reveal" style="--d:.18s">
+            <div class="service-icon">☀</div>
+            <h3>Cirurgia Refrativa</h3>
+            <p>Correção de miopia, hipermetropia e astigmatismo com laser.</p>
+            <ul><li>LASIK / PRK</li><li>Avaliação antes da cirurgia</li><li>Acompanhamento</li></ul>
+          </article>
+
+          <article class="service-card reveal" style="--d:.24s">
+            <div class="service-icon">✦</div>
+            <h3>Lentes de Contato</h3>
+            <p>Escolha, adaptação e acompanhamento de lentes de contato.</p>
+            <ul><li>Adaptação</li><li>Lentes rígidas</li><li>Como usar e cuidar</li></ul>
+          </article>
+
+          <article class="service-card reveal" style="--d:.3s">
+            <div class="service-icon">✚</div>
+            <h3>Pequenas Cirurgias</h3>
+            <p>Procedimentos simples, feitos na clínica, como a remoção de calázio.</p>
+            <ul><li>Calázio</li><li>Avaliação antes</li><li>Orientação depois</li></ul>
+          </article>
+        </div>      </div>
+    </section>
+
+
+    <!-- ===== DEPOIMENTOS ===== -->
+    <section class="section" id="depoimentos">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">Depoimentos</span>
+          <h2>O que os pacientes<br />dizem.</h2>
+        </div>
+
+        <div class="testimonials">
+          <figure class="testimonial reveal" style="--d:0s">
+            <div class="stars">★★★★★</div>
+            <blockquote>
+              “Fui tratada de catarata e voltei a ler sem óculos. A equipe explicou cada
+              etapa com paciência e me senti segura do começo ao fim.”
+            </blockquote>
+            <figcaption><span class="avatar">MS</span><div><strong>Maria S.</strong><small>Salvador · Cirurgia de catarata</small></div></figcaption>
+          </figure>
+
+          <figure class="testimonial reveal" style="--d:.08s">
+            <div class="stars">★★★★★</div>
+            <blockquote>
+              “Fiz a cirurgia refrativa e no dia seguinte já enxergava sem óculos.
+              A avaliação pré-operatória foi detalhada e me passou muita segurança.”
+            </blockquote>
+            <figcaption><span class="avatar">RC</span><div><strong>Rafael C.</strong><small>Lauro de Freitas · Cirurgia refrativa</small></div></figcaption>
+          </figure>
+
+          <figure class="testimonial reveal" style="--d:.16s">
+            <div class="stars">★★★★★</div>
+            <blockquote>
+              “Fiz LASIK e no dia seguinte já estava dirigindo. Atendimento no horário,
+              ambiente impecável e resultados acima do esperado.”
+            </blockquote>
+            <figcaption><span class="avatar">JV</span><div><strong>Juliana V.</strong><small>Salvador · Cirurgia refrativa</small></div></figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== CONTATO ===== -->
+    <section class="section section-alt" id="contato">
+      <div class="container contact-grid">
+        <div class="contact-copy reveal">
+          <span class="eyebrow">Agendamento</span>
+          <h2>Agende<br />sua consulta.</h2>
+          <p>
+            Preencha o formulário e entraremos em contato para confirmar o horário.
+            Atendemos particular e por convênios.
+          </p>
+
+          <ul class="contact-info">
+            <li><span class="ci-icon">⌖</span><div><strong>Endereço</strong><p>Av. Sete de Setembro, 400, Ed. Politécnica, sala 122<br />São Pedro · Salvador · Bahia · 40080-001<br /><a class="ci-link" href="https://maps.google.com/maps?udm&amp;fvr=1&amp;pvq=CgsvZy8xdGQ0XzEyNSIiChxjbGluaWNhIGRlIG9saG9zIHNhbnRhIGx1Y2lhEAIYA4kBgmCkzSkgx8E&amp;lqi=ChxjbGluaWNhIGRlIG9saG9zIHNhbnRhIGx1Y2lhSMWIvsLlgICACFpAEAAQARACEAMQBBgAGAEYAhgDGAQiHGNsaW5pY2EgZGUgb2xob3Mgc2FudGEgbHVjaWEqDAgCEAAQARACEAMQBJIBD2V5ZV9jYXJlX2NlbnRlcg&amp;vet=10CAAQoqAOahcKEwj46szbs7iYAxUAAAAAHQAAAAAQCg..i&amp;cs=0&amp;um=1&amp;ie=UTF-8&amp;fb=1&amp;gl=br&amp;sa=X&amp;ftid=0x71604ed1a196f27:0xc1c72029cda46082" target="_blank" rel="noopener">Como chegar no Google Maps →</a></p></div></li>
+            <li><span class="ci-icon">✆</span><div><strong>Telefone</strong><p>(71) 3322-5777 · (71) 3322-5322 · (71) 3322-1818<br />WhatsApp: (71) 99175-6330</p></div></li>
+            <li><span class="ci-icon">✉</span><div><strong>E-mail</strong><p>cosl@uol.com.br</p></div></li>
+            <li><span class="ci-icon">◷</span><div><strong>Horário</strong><p>Seg. a sex. 7h às 19h</p></div></li>
+          </ul>
+        </div>
+
+        <form class="contact-form reveal" id="contactForm" novalidate>
+          <div class="field">
+            <label for="nome">Nome completo</label>
+            <input type="text" id="nome" name="nome" placeholder="Como podemos te chamar?" required />
+          </div>
+          <div class="field-row">
+            <div class="field">
+              <label for="telefone">Telefone / WhatsApp</label>
+              <input type="tel" id="telefone" name="telefone" placeholder="(71) 9 0000-0000" required />
+            </div>
+            <div class="field">
+              <label for="email">E-mail</label>
+              <input type="email" id="email" name="email" placeholder="voce@email.com" required />
+            </div>
+          </div>
+          <div class="field-row">
+            <div class="field">
+              <label for="especialidade">Especialidade</label>
+              <select id="especialidade" name="especialidade">
+                <option>Consulta geral</option>
+                <option>Catarata</option>
+                <option>Glaucoma</option>
+                <option>Cirurgia refrativa</option>
+                <option>Lentes de contato</option>
+                <option>Pequenas cirurgias (calázio)</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="data">Data preferida</label>
+              <input type="date" id="data" name="data" />
+            </div>
+          </div>
+          <div class="field">
+            <label for="mensagem">Observações</label>
+            <textarea id="mensagem" name="mensagem" rows="3" placeholder="Conte rapidamente o que você sente..."></textarea>
+          </div>
+
+          <button class="btn btn-primary btn-block" type="submit">
+            Solicitar agendamento
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </button>
+          <p class="form-note" id="formNote" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a class="brand" href="#inicio" aria-label="Clínica de Olhos Santa Lúcia, início">
+        <svg class="brand-logo" viewBox="22 34 476 220" role="img" aria-label="Logomarca Santa Lúcia" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <radialGradient id="fsf" cx=".36" cy=".3" r=".82"><stop offset="0" stop-color="#FFE3E8"/><stop offset=".5" stop-color="#F0B5C0"/><stop offset="1" stop-color="#D6455D"/></radialGradient>
+    <linearGradient id="fbw" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#F7C7D0"/><stop offset="1" stop-color="#F0B5C0"/></linearGradient>
+  </defs>
+  <path d="M30 150 L196 150 C206 190 236 212 272 214 C334 214 424 190 490 142 C440 216 350 252 265 248 C150 248 60 216 30 150 Z" fill="url(#fbw)"/>
+  <circle cx="262" cy="108" r="68" fill="url(#fsf)"/>
+  <ellipse cx="238" cy="78" rx="19" ry="11" fill="#fff" opacity=".6" transform="rotate(-32 238 78)"/>
+  <ellipse cx="236" cy="77" rx="8" ry="4.5" fill="#fff" opacity=".95" transform="rotate(-32 236 77)"/>
+</svg>
+        <span class="brand-text">
+          <span class="bt-1">clínica de olhos</span>
+          <span class="bt-2">SANTA LÚCIA</span>
+        </span>
+      </a>
+        <p class="footer-desc">
+          Clínica de olhos em Salvador, Bahia.
+          Responsável técnico: Dr. João Miranda, CRM-BA 3870.
+        </p>
+      </div>
+
+      <div class="footer-col">
+        <h4>Navegue</h4>
+        <a href="#sobre">A Clínica</a>
+        <a href="#especialidades">Especialidades</a>
+        <a href="#depoimentos">Depoimentos</a>
+        <a href="#contato">Contato</a>
+      </div>
+
+      <div class="footer-col">
+        <h4>Especialidades</h4>
+        <a href="#especialidades">Catarata</a>
+        <a href="#especialidades">Glaucoma</a>
+        <a href="#especialidades">Cirurgia refrativa</a>
+        <a href="#especialidades">Lentes de contato</a>
+        <a href="#especialidades">Pequenas cirurgias</a>
+      </div>
+
+      <div class="footer-col">
+        <h4>Atendimento</h4>
+        <p class="footer-p">Av. Sete de Setembro, 400, Ed. Politécnica, sala 122<br />São Pedro · Salvador · Bahia · 40080-001<br /><a class="ci-link" href="https://maps.google.com/maps?udm&amp;fvr=1&amp;pvq=CgsvZy8xdGQ0XzEyNSIiChxjbGluaWNhIGRlIG9saG9zIHNhbnRhIGx1Y2lhEAIYA4kBgmCkzSkgx8E&amp;lqi=ChxjbGluaWNhIGRlIG9saG9zIHNhbnRhIGx1Y2lhSMWIvsLlgICACFpAEAAQARACEAMQBBgAGAEYAhgDGAQiHGNsaW5pY2EgZGUgb2xob3Mgc2FudGEgbHVjaWEqDAgCEAAQARACEAMQBJIBD2V5ZV9jYXJlX2NlbnRlcg&amp;vet=10CAAQoqAOahcKEwj46szbs7iYAxUAAAAAHQAAAAAQCg..i&amp;cs=0&amp;um=1&amp;ie=UTF-8&amp;fb=1&amp;gl=br&amp;sa=X&amp;ftid=0x71604ed1a196f27:0xc1c72029cda46082" target="_blank" rel="noopener">Como chegar →</a></p>
+        <p class="footer-p">(71) 3322-5777<br />(71) 3322-5322<br />(71) 3322-1818<br />cosl@uol.com.br</p>
+        <div class="footer-social">
+          <a href="#" aria-label="Instagram">IG</a>
+          <a href="#" aria-label="Facebook">FB</a>
+          <a href="https://wa.me/5571991756330" target="_blank" rel="noopener" aria-label="WhatsApp">WA</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <p>© <span id="year">2026</span> Clínica de Olhos Santa Lúcia. Todos os direitos reservados.</p>
+      <p>Este site não substitui avaliação médica.</p>
+    </div>
+  </footer>
+
+  <a class="whatsapp-fab" href="https://wa.me/5571991756330" target="_blank" rel="noopener" aria-label="Agendar pelo WhatsApp">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 0 0-7.7 13.6L3 21l4.5-1.2A9 9 0 1 0 12 3z" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M8.8 8.4c-.3.6-.4 1.3.1 2.2.6 1.1 1.7 2.2 2.8 2.8.9.5 1.6.4 2.2.1l.9-.6-1.2-1.4-.9.4c-.4-.2-.9-.6-1.3-1-.4-.4-.8-.9-1-1.3l.4-.9L9.4 7.5l-.6.9z" fill="currentColor"/></svg>
+  </a>
+
+  <script src="assets/js/scene3d.js" defer></script>
+  <script src="assets/js/main.js" defer></script>
+</body>
+</html>

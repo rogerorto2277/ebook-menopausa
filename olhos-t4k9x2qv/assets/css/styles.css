@@ -1,0 +1,253 @@
+/* ============================================================
+   Clínica de Olhos Santa Lúcia — estilos
+   ============================================================ */
+@import url("parts/hero.css");
+@import url("parts/sections.css");
+@import url("parts/contact-footer.css");
+
+:root {
+  --surface: rgba(255, 255, 255, 0.045);
+  --line: rgba(255, 170, 185, 0.14);
+  --line-strong: rgba(255, 170, 185, 0.28);
+
+  --text: #fff0f2;
+  --text-dim: #d9b3ba;
+  --text-mute: #a8828b;
+
+  --mint: #f7a8b4;
+  --cyan: #d6455d;
+  --violet: #8e1f38;
+  --gold: #ffd79a;
+
+  --grad-main: linear-gradient(115deg, #f7a8b4 0%, #d6455d 45%, #8e1f38 100%);
+  --grad-soft: linear-gradient(150deg, rgba(247,168,180,.16), rgba(142,31,56,.14));
+
+  --radius: 22px;
+  --radius-sm: 14px;
+  --shadow: 0 30px 70px -30px rgba(30, 3, 10, 0.9);
+
+  --font: "Plus Jakarta Sans", "Segoe UI", system-ui, sans-serif;
+
+  --maxw: 1200px;
+  --header-h: 132px;
+
+  --ease: cubic-bezier(.22,.68,.24,1);
+}
+
+* { box-sizing: border-box; }
+
+html { scroll-behavior: smooth; }
+
+body {
+  margin: 0;
+  font-family: var(--font);
+  background:
+    radial-gradient(1200px 700px at 78% -10%, rgba(214,69,93,.20), transparent 62%),
+    radial-gradient(900px 600px at 8% 12%, rgba(142,31,56,.24), transparent 60%),
+    radial-gradient(1000px 800px at 50% 110%, rgba(247,168,180,.08), transparent 66%),
+    linear-gradient(180deg, #1c0710 0%, #240a14 45%, #1a0610 100%);
+  background-attachment: fixed;
+  color: var(--text);
+  line-height: 1.65;
+  -webkit-font-smoothing: antialiased;
+  overflow-x: hidden;
+}
+
+img, svg { max-width: 100%; }
+a { color: inherit; text-decoration: none; }
+
+h1, h2, h3, h4 {
+  margin: 0 0 .5em;
+  line-height: 1.12;
+  letter-spacing: -.02em;
+  font-weight: 700;
+}
+
+h1 { font-size: clamp(2.35rem, 5.1vw, 4.1rem); font-weight: 800; }
+h2 { font-size: clamp(1.85rem, 3.6vw, 2.9rem); }
+h3 { font-size: 1.16rem; }
+p  { margin: 0 0 1em; color: var(--text-dim); }
+
+.container {
+  width: min(100% - 2.6rem, var(--maxw));
+  margin-inline: auto;
+}
+
+/* ---------- canvas 3D de fundo ---------- */
+#scene3d {
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 0;
+  pointer-events: none;
+  opacity: .9;
+}
+
+main, .site-footer, .site-header { position: relative; z-index: 1; }
+
+/* ---------- botões ---------- */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  gap: .6rem;
+  padding: .92rem 1.5rem;
+  border-radius: 999px;
+  font-weight: 600;
+  font-size: .95rem;
+  letter-spacing: .01em;
+  border: 1px solid transparent;
+  cursor: pointer;
+  transition: transform .35s var(--ease), box-shadow .35s var(--ease), background .3s, border-color .3s, color .3s;
+  will-change: transform;
+}
+.btn svg { width: 18px; height: 18px; transition: transform .35s var(--ease); }
+.btn:hover svg { transform: translateX(4px); }
+.btn:active { transform: scale(.98); }
+
+.btn-primary {
+  background: var(--grad-main);
+  color: #220610;
+  box-shadow: 0 14px 40px -14px rgba(214,69,93,.75), inset 0 1px 0 rgba(255,255,255,.4);
+}
+.btn-primary:hover { transform: translateY(-2px); box-shadow: 0 20px 48px -14px rgba(214,69,93,.9); }
+
+.btn-ghost {
+  background: rgba(255,255,255,.04);
+  border-color: var(--line-strong);
+  color: var(--text);
+  backdrop-filter: blur(8px);
+}
+.btn-ghost:hover { background: rgba(255,255,255,.09); border-color: rgba(247,168,180,.5); transform: translateY(-2px); }
+
+.btn-sm { padding: .68rem 1.15rem; font-size: .87rem; }
+.btn-block { width: 100%; justify-content: center; }
+
+/* ---------- header ---------- */
+.site-header {
+  position: fixed;
+  top: 0; left: 0; right: 0;
+  z-index: 100;
+  transition: background .4s, box-shadow .4s, border-color .4s;
+  border-bottom: 1px solid transparent;
+}
+.site-header.scrolled {
+  background: rgba(28, 7, 16, .76);
+  -webkit-backdrop-filter: blur(22px) saturate(150%);
+  backdrop-filter: blur(22px) saturate(150%);
+  border-bottom-color: var(--line);
+  box-shadow: 0 20px 50px -30px #000;
+}
+
+.header-inner {
+  width: min(100% - 2.6rem, var(--maxw));
+  margin-inline: auto;
+  height: var(--header-h);
+  display: flex;
+  align-items: center;
+  gap: 1.6rem;
+}
+
+.brand { display: inline-flex; align-items: center; gap: .95rem; flex-shrink: 0; }
+.brand-mark {
+  width: 104px; height: 104px;
+  flex: 0 0 auto;
+  display: grid; place-items: center;
+  border-radius: 30px;
+  background: linear-gradient(150deg, rgba(247,168,180,.18), rgba(142,31,56,.20));
+  border: 1px solid var(--line-strong);
+  box-shadow: inset 0 1px 0 rgba(255,255,255,.16), 0 10px 30px -18px rgba(214,69,93,.9);
+}
+.brand-eye { width: 78px; height: 78px; filter: drop-shadow(0 0 10px rgba(214,69,93,.6)); }
+.brand-text strong { display: block; font-size: 1.16rem; line-height: 1.1; letter-spacing: -.01em; font-weight: 700; }
+.brand-text em { font-style: normal; background: var(--grad-main); -webkit-background-clip: text; background-clip: text; color: transparent; }
+.brand-text small { font-size: .74rem; letter-spacing: .22em; text-transform: uppercase; color: var(--text-mute); }
+
+.main-nav {
+  margin-left: auto;
+  display: flex;
+  gap: 1.75rem;
+  font-size: .9rem;
+  color: var(--text-dim);
+}
+.main-nav a { position: relative; padding: .35rem 0; transition: color .3s; }
+.main-nav a::after {
+  content: ""; position: absolute; left: 0; bottom: 0; height: 2px; width: 0;
+  background: var(--grad-main); border-radius: 2px; transition: width .35s var(--ease);
+}
+.main-nav a:hover { color: var(--text); }
+.main-nav a:hover::after { width: 100%; }
+
+.header-cta { white-space: nowrap; }
+
+.nav-toggle {
+  display: none;
+  width: 44px; height: 44px;
+  border-radius: 12px;
+  border: 1px solid var(--line-strong);
+  background: rgba(255,255,255,.05);
+  cursor: pointer;
+  padding: 0;
+  position: relative;
+}
+.nav-toggle span {
+  position: absolute; left: 50%; width: 18px; height: 2px; border-radius: 2px;
+  background: var(--text); transform: translateX(-50%);
+  transition: transform .35s var(--ease), opacity .25s;
+}
+.nav-toggle span:nth-child(1) { top: 15px; }
+.nav-toggle span:nth-child(2) { top: 21px; }
+.nav-toggle span:nth-child(3) { top: 27px; }
+.nav-toggle.open span:nth-child(1) { transform: translateX(-50%) translateY(6px) rotate(45deg); }
+.nav-toggle.open span:nth-child(2) { opacity: 0; }
+.nav-toggle.open span:nth-child(3) { transform: translateX(-50%) translateY(-6px) rotate(-45deg); }
+
+.mobile-menu {
+  display: none;
+  flex-direction: column;
+  gap: .35rem;
+  padding: 1rem 1.3rem 1.6rem;
+  background: rgba(28,7,16,.97);
+  -webkit-backdrop-filter: blur(22px);
+  backdrop-filter: blur(22px);
+  border-bottom: 1px solid var(--line);
+}
+.mobile-menu a { padding: .75rem .4rem; border-bottom: 1px solid rgba(255,170,185,.08); color: var(--text-dim); }
+.mobile-menu a.btn { border-bottom: 0; color: #220610; margin-top: .8rem; }
+.mobile-menu.open { display: flex; }
+
+
+
+/* ---------- responsivo do cabeçalho (logo) ---------- */
+@media (max-width: 1180px) {
+  .brand-mark { width: 88px; height: 88px; border-radius: 26px; }
+  .brand-eye { width: 66px; height: 66px; }
+}
+@media (max-width: 760px) {
+  .brand-mark { width: 72px; height: 72px; border-radius: 22px; }
+  .brand-eye { width: 54px; height: 54px; }
+}
+@media (max-width: 1180px) {
+  .main-nav { display: none; }
+  .header-cta { margin-left: auto; }
+  .nav-toggle { display: block; }
+}
+@media (max-width: 760px) {
+  .header-cta { display: none; }
+}
+
+/* ---------- nova logomarca (esfera + pálpebra) ---------- */
+.brand { gap: 1.05rem; }
+.brand-logo { width: 150px; height: auto; flex: 0 0 auto; display: block; filter: drop-shadow(0 6px 18px rgba(214,69,93,.35)); }
+.brand-text { display: flex; flex-direction: column; justify-content: center; gap: .1rem; }
+.bt-1 { font-family: "Nunito", var(--font); font-weight: 700; font-size: 1.12rem; line-height: 1; letter-spacing: .02em; color: var(--text); }
+.bt-2 { font-family: "Barlow Condensed", var(--font); font-weight: 700; font-size: 2.35rem; line-height: .95; letter-spacing: .02em; color: var(--text); text-transform: uppercase; }
+.footer-brand .brand-logo { width: 118px; }
+.footer-brand .bt-1 { font-size: .98rem; }
+.footer-brand .bt-2 { font-size: 1.9rem; }
+@media (max-width: 1180px) { .brand-logo { width: 128px; } .bt-1 { font-size: 1rem; } .bt-2 { font-size: 2rem; } }
+@media (max-width: 760px)  { .brand-logo { width: 92px; } .brand { gap: .7rem; } .bt-1 { font-size: .82rem; } .bt-2 { font-size: 1.5rem; } }
+
+/* link de endereço (Google Maps) */
+.ci-link { display: inline-block; margin-top: .35rem; color: var(--mint); font-weight: 600; text-decoration: underline; text-underline-offset: 3px; }
+.ci-link:hover { color: #fff; }
