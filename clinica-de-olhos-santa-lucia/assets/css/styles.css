@@ -7,24 +7,24 @@
 
 :root {
   --surface: rgba(255, 255, 255, 0.045);
-  --line: rgba(235,190,140, 0.14);
-  --line-strong: rgba(235,190,140, 0.28);
+  --line: rgba(240,170,150, 0.14);
+  --line-strong: rgba(240,170,150, 0.28);
 
-  --text: #fbf1e4;
-  --text-dim: #d8bfa3;
-  --text-mute: #a58d74;
+  --text: #fff1ee;
+  --text-dim: #dcb4aa;
+  --text-mute: #a98179;
 
-  --mint: #e0b07a;
-  --cyan: #b0773a;
-  --violet: #6e4420;
-  --gold: #f2d08c;
+  --mint: #ee9c88;
+  --cyan: #c2402f;
+  --violet: #6e1410;
+  --gold: #ffd79a;
 
-  --grad-main: linear-gradient(115deg, #e0b07a 0%, #b0773a 45%, #6e4420 100%);
-  --grad-soft: linear-gradient(150deg, rgba(224,176,122,.16), rgba(110,68,32,.14));
+  --grad-main: linear-gradient(115deg, #ee9c88 0%, #c2402f 45%, #6e1410 100%);
+  --grad-soft: linear-gradient(150deg, rgba(238,156,136,.16), rgba(110,20,16,.14));
 
   --radius: 22px;
   --radius-sm: 14px;
-  --shadow: 0 30px 70px -30px rgba(22,10,3, 0.9);
+  --shadow: 0 30px 70px -30px rgba(28,6,3, 0.9);
 
   --font: "Plus Jakarta Sans", "Segoe UI", system-ui, sans-serif;
 
@@ -42,10 +42,10 @@ body {
   margin: 0;
   font-family: var(--font);
   background:
-    radial-gradient(1200px 700px at 78% -10%, rgba(176,119,58,.20), transparent 62%),
-    radial-gradient(900px 600px at 8% 12%, rgba(110,68,32,.24), transparent 60%),
-    radial-gradient(1000px 800px at 50% 110%, rgba(224,176,122,.08), transparent 66%),
-    linear-gradient(180deg, #170e07 0%, #1f140a 45%, #150c06 100%);
+    radial-gradient(1200px 700px at 78% -10%, rgba(194,64,47,.20), transparent 62%),
+    radial-gradient(900px 600px at 8% 12%, rgba(110,20,16,.24), transparent 60%),
+    radial-gradient(1000px 800px at 50% 110%, rgba(238,156,136,.08), transparent 66%),
+    linear-gradient(180deg, #1a0806 0%, #240d09 45%, #170705 100%);
   background-attachment: fixed;
   color: var(--text);
   line-height: 1.65;
@@ -107,10 +107,10 @@ main, .site-footer, .site-header { position: relative; z-index: 1; }
 
 .btn-primary {
   background: var(--grad-main);
-  color: #1b1008;
-  box-shadow: 0 14px 40px -14px rgba(176,119,58,.75), inset 0 1px 0 rgba(255,255,255,.4);
+  color: #1f0907;
+  box-shadow: 0 14px 40px -14px rgba(194,64,47,.75), inset 0 1px 0 rgba(255,255,255,.4);
 }
-.btn-primary:hover { transform: translateY(-2px); box-shadow: 0 20px 48px -14px rgba(176,119,58,.9); }
+.btn-primary:hover { transform: translateY(-2px); box-shadow: 0 20px 48px -14px rgba(194,64,47,.9); }
 
 .btn-ghost {
   background: rgba(255,255,255,.04);
@@ -118,7 +118,7 @@ main, .site-footer, .site-header { position: relative; z-index: 1; }
   color: var(--text);
   backdrop-filter: blur(8px);
 }
-.btn-ghost:hover { background: rgba(255,255,255,.09); border-color: rgba(224,176,122,.5); transform: translateY(-2px); }
+.btn-ghost:hover { background: rgba(255,255,255,.09); border-color: rgba(238,156,136,.5); transform: translateY(-2px); }
 
 .btn-sm { padding: .68rem 1.15rem; font-size: .87rem; }
 .btn-block { width: 100%; justify-content: center; }
@@ -132,7 +132,7 @@ main, .site-footer, .site-header { position: relative; z-index: 1; }
   border-bottom: 1px solid transparent;
 }
 .site-header.scrolled {
-  background: rgba(23,14,7, .76);
+  background: rgba(26,8,6, .76);
   -webkit-backdrop-filter: blur(22px) saturate(150%);
   backdrop-filter: blur(22px) saturate(150%);
   border-bottom-color: var(--line);
@@ -154,11 +154,11 @@ main, .site-footer, .site-header { position: relative; z-index: 1; }
   flex: 0 0 auto;
   display: grid; place-items: center;
   border-radius: 30px;
-  background: linear-gradient(150deg, rgba(224,176,122,.18), rgba(110,68,32,.20));
+  background: linear-gradient(150deg, rgba(238,156,136,.18), rgba(110,20,16,.20));
   border: 1px solid var(--line-strong);
-  box-shadow: inset 0 1px 0 rgba(255,255,255,.16), 0 10px 30px -18px rgba(176,119,58,.9);
+  box-shadow: inset 0 1px 0 rgba(255,255,255,.16), 0 10px 30px -18px rgba(194,64,47,.9);
 }
-.brand-eye { width: 78px; height: 78px; filter: drop-shadow(0 0 10px rgba(176,119,58,.6)); }
+.brand-eye { width: 78px; height: 78px; filter: drop-shadow(0 0 10px rgba(194,64,47,.6)); }
 .brand-text strong { display: block; font-size: 1.16rem; line-height: 1.1; letter-spacing: -.01em; font-weight: 700; }
 .brand-text em { font-style: normal; background: var(--grad-main); -webkit-background-clip: text; background-clip: text; color: transparent; }
 .brand-text small { font-size: .74rem; letter-spacing: .22em; text-transform: uppercase; color: var(--text-mute); }
@@ -207,13 +207,13 @@ main, .site-footer, .site-header { position: relative; z-index: 1; }
   flex-direction: column;
   gap: .35rem;
   padding: 1rem 1.3rem 1.6rem;
-  background: rgba(23,14,7,.97);
+  background: rgba(26,8,6,.97);
   -webkit-backdrop-filter: blur(22px);
   backdrop-filter: blur(22px);
   border-bottom: 1px solid var(--line);
 }
-.mobile-menu a { padding: .75rem .4rem; border-bottom: 1px solid rgba(235,190,140,.08); color: var(--text-dim); }
-.mobile-menu a.btn { border-bottom: 0; color: #1b1008; margin-top: .8rem; }
+.mobile-menu a { padding: .75rem .4rem; border-bottom: 1px solid rgba(240,170,150,.08); color: var(--text-dim); }
+.mobile-menu a.btn { border-bottom: 0; color: #1f0907; margin-top: .8rem; }
 .mobile-menu.open { display: flex; }
 
 
@@ -238,7 +238,7 @@ main, .site-footer, .site-header { position: relative; z-index: 1; }
 
 /* ---------- nova logomarca (esfera + pálpebra) ---------- */
 .brand { gap: 1.05rem; }
-.brand-logo { width: 150px; height: auto; flex: 0 0 auto; display: block; filter: drop-shadow(0 6px 18px rgba(176,119,58,.35)); }
+.brand-logo { width: 150px; height: auto; flex: 0 0 auto; display: block; filter: drop-shadow(0 6px 18px rgba(194,64,47,.35)); }
 .brand-text { display: flex; flex-direction: column; justify-content: center; gap: .1rem; }
 .bt-1 { font-family: "Nunito", var(--font); font-weight: 700; font-size: 1.12rem; line-height: 1; letter-spacing: .02em; color: var(--text); }
 .bt-2 { font-family: "Barlow Condensed", var(--font); font-weight: 700; font-size: 2.35rem; line-height: .95; letter-spacing: .02em; color: var(--text); text-transform: uppercase; }
