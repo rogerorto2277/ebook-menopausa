@@ -90,9 +90,9 @@
   var positions = [], colors = [], sizes = [];
 
   var PALETTE = [
-    [0.969, 0.659, 0.706],  // rosa champanhe
-    [0.839, 0.271, 0.365],  // bordo vibrante
-    [0.557, 0.122, 0.220],  // bordo profundo
+    [0.878, 0.690, 0.478],  // bronze claro
+    [0.690, 0.467, 0.227],  // bronze
+    [0.431, 0.267, 0.125],  // bronze escuro
     [1.000, 0.843, 0.604]   // dourado
   ];
 
